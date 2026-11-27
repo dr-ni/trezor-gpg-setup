@@ -216,7 +216,7 @@ gpg --list-keys
 Example output:
 ```
 sec   nistp256 1970-01-01 [SC]
-      0D51A98FB69A6887ED489FC1514E25BFCC1CCF35
+      9338F86E6287D745C89C371D802147FED2CC4D66
 uid           [ultimate] First Last <email@example.com>
 ssb   nistp256 1970-01-01 [E]
 ```
@@ -937,7 +937,7 @@ GNUPGHOME=~/.gnupg-trezor evolution &
 2. Select your account → **Edit**
 3. Open the **Security** tab
 4. Enter your fingerprint in **PGP/GPG Key ID**:
-   `0D51A98FB69A6887ED489FC1514E25BFCC1CCF35`
+   `9338F86E6287D745C89C371D802147FED2CC4D66`
 5. Enable:
    - **Sign outgoing messages by default**
    - (optional) **Encrypt outgoing messages by default**
@@ -965,14 +965,14 @@ must be imported manually.
 
 ```bash
 GNUPGHOME=~/.gnupg-trezor gpg --export --armor \
-  0D51A98FB69A6887ED489FC1514E25BFCC1CCF35 > ~/trezor-gpg-public.asc
+  9338F86E6287D745C89C371D802147FED2CC4D66 > ~/trezor-gpg-public.asc
 ```
 
 **Export your secret key stub** (the stub points to the Trezor, no private key material is exported):
 
 ```bash
 GNUPGHOME=~/.gnupg-trezor gpg --export-secret-keys --armor \
-  0D51A98FB69A6887ED489FC1514E25BFCC1CCF35 > ~/trezor-gpg-secret-stub.asc
+  9338F86E6287D745C89C371D802147FED2CC4D66 > ~/trezor-gpg-secret-stub.asc
 ```
 
 **Import into Thunderbird:**
